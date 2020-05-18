@@ -3,4 +3,4 @@
 
 ***
 
-[Credits](https://github.com/TheDushan/OpenWolf-Engine/wiki/Credits) • [Licenses](https://github.com/TheDushan/OpenWolf-Engine/wiki/Licenses)
+[Credits](https://github.com/TheDushan/OpenWolf-Engine/wiki/Credits) • [Licenses](https://www.gnu.org/licenses/gpl-3.0.en.html)
