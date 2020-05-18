@@ -22,6 +22,10 @@ Credits
     * Thilo Schulz,
     * Zachary J. Slater,
     * Tony J. White,
+    * Andrei Drexler, 
+    * Richard Allen,
+    * Matthias Bentrup
+    * Kirk Barnes
     * ...and many, many others!
 
 ***
@@ -105,4 +109,6 @@ Credits
     * SomaZ,
     * Avygeil,
     * p5yc0runn3r,
+    * Stephen Larroque,
+    * Laszlo Menczel,
     * ...and many, many others!
