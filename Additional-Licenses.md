@@ -22,8 +22,8 @@ Engine is shipped with additional license information.
 
 * `s_adpcm.cpp` - Copyright: © 1992 Stichting Mathematisch Centrum, Amsterdam, The Netherlands License: snd_adpcm-permissive
 `md5.cpp` - Ron Rivest, This code is in the public domain
-* `IOAPI.h` Copyright (C) 1998-2010 Gilles Vollant (minizip) ( http://www.winimage.com/zLibDll/minizip.html ), Copyright (C) 2009-2010 Mathias Svensson ( http://result42.com )
-* `Puff.cpp` - Copyright (C) 2006 - Joerg Dietrich <dietrich_joerg@gmx.de>, Copyright (C) 2002, 2003 Mark Adler, all rights reserved  version 1.7, 3 Mar 2002
-* `Puff.h` - Copyright (C) 2006 - Joerg Dietrich <dietrich_joerg@gmx.de>, Copyright (C) 2002, 2003 Mark Adler, all rights reserved  version 1.7, 3 Mar 2002
-* `Unzip.cpp` - Copyright (C) 1998-2010 Gilles Vollant (minizip) ( http://www.winimage.com/zLibDll/minizip.html )
-* `Unzip.h` - Copyright (C) 1998-2010 Gilles Vollant (minizip) ( http://www.winimage.com/zLibDll/minizip.html )
+* `IOAPI.h` Copyright (C) 1998-2010 Gilles Vollant [minizip](http://www.winimage.com/zLibDll/minizip.html), Copyright (C) 2009-2010 Mathias Svensson ( http://result42.com )
+* `Puff.cpp` - Copyright (C) 2006 - Joerg Dietrich, Copyright (C) 2002, 2003 Mark Adler, all rights reserved, version 1.7, 3 Mar 2002
+* `Puff.h` - Copyright (C) 2006 - Joerg Dietrich, Copyright (C) 2002, 2003 Mark Adler, all rights reserved, version 1.7, 3 Mar 2002
+* `Unzip.cpp` - Copyright (C) 1998-2010 Gilles Vollant [minizip](http://www.winimage.com/zLibDll/minizip.html)
+* `Unzip.h` - Copyright (C) 1998-2010 Gilles Vollant [minizip](http://www.winimage.com/zLibDll/minizip.html)
