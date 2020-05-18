@@ -1,5 +1,5 @@
 ## Miscellaneous
-## Legalese and extra information
+## Legal and extra information
 
 ***
 
