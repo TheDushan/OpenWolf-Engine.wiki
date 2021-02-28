@@ -58,11 +58,6 @@ Credits
 
 ***
 
-  - [QIO project](https://sourceforge.net/projects/qio/)
-    * Vodin
-
-***
-
   - [ETLegacy project](https://github.com/etlegacy/etlegacy/)
     * Arnaud 'Aranud' Marty,
     * Ron 'core-c' Driessen,
@@ -111,4 +106,5 @@ Credits
     * p5yc0runn3r,
     * Stephen Larroque,
     * Laszlo Menczel,
+    * Nate 'L0,
     * ...and many, many others!
