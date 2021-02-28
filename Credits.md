@@ -77,7 +77,30 @@ Credits
     * ...and many, many others!
 
 ***
-
+  - [GrangerHub project](https://github.com/GrangerHub/tremulous)
+    * dGr8LookingSparky
+    * cron
+    * blowFish
+    * Xembie (a.k.a. Sex):
+    * jkent
+    * cengique (a.k.a. cengo)
+    * Oblivion
+    * Refantine
+    * Helper Bot:
+    * Code_Man
+    * Hendrich
+    * Foe Of Eternity
+    * GuineaPig
+    * NewSource
+    * WoGoMo
+    * Breakz
+    * Kreative
+    * GlobalWarming
+    * rlb
+    * ThatRudeMan (a.k.a. Prateek
+    * Nucklear Grangar
+    * MaeJong
+***
   - [ETXreaL/Xreal project](https://sourceforge.net/projects/xreal/)
 
     * Robert "Tr3B" Beckebans,
@@ -96,6 +119,7 @@ Credits
     * Neil “haste” Toronto,
     * Andrew "DerSaidin" Browne,
     * ...and many, many others!
+
 
 ***
 
