@@ -131,4 +131,5 @@ Credits
     * Stephen Larroque,
     * Laszlo Menczel,
     * Nate 'L0,
+    * Knightmare,
     * ...and many, many others!
